@@ -1,9 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<!-- NetBird KS update feed. Written and signed by the release workflow of netbird-ks; any manual edit breaks the feed signature. -->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>NetBird KS</title>
     <link>https://smwbev.github.io/netbird-ks-releases/appcast.xml</link>
     <description>NetBird KS updates. The release pipeline rewrites and signs this feed.</description>
     <language>en</language>
+    <item>
+      <title>NetBird KS 0.0.1-rc.1</title>
+      <pubDate>Mon, 07 Dec 2026 20:17:19 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.0.1-rc.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/smwbev/netbird-ks-releases/releases/download/v0.0.1-rc.1/NetBird-KS-0.0.1-rc.1.pkg" length="1156473" type="application/octet-stream" sparkle:installationType="package" sparkle:edSignature="Jfp4EXdnNib9HFGDAwC6kciqjAadyDtlcTUoQkeJj8RdEe7z3mC5e57LCe1qWhyDKN6m3/JoVg2rGthC2vULAA==" />
+    </item>
   </channel>
 </rss>
+<!-- sparkle-signatures:
+edSignature: irVqq2WzU5SUs1Ju1u4WqSTTXzeZrQzfimWu75EYle8OPf15aLZz+r7XJBwyUWXMshAQyID88JaGF7jLQzzfBQ==
+length: 1162
+-->

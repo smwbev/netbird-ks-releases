@@ -6,6 +6,15 @@
     <link>https://smwbev.github.io/netbird-ks-releases/appcast.xml</link>
     <description>NetBird KS updates. The release pipeline rewrites and signs this feed.</description>
     <language>en</language>
+    <sparkle:bundleIdentifier>com.gbxteam.netbirdks</sparkle:bundleIdentifier>
+    <item>
+      <title>NetBird KS 0.1.0-alpha.1</title>
+      <pubDate>Wed, 09 Dec 2026 07:27:52 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-alpha.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/smwbev/netbird-ks-releases/releases/download/v0.1.0-alpha.1/NetBird-KS-0.1.0-alpha.1.pkg" length="14260173" type="application/octet-stream" sparkle:installationType="package" sparkle:edSignature="dJqkgpLgToIRQSvFUA7LIygbCRIdSSP0yq1KxlK8aITdppnFQuaoiAT3JZwbofCtVY2pGBSwZF0ZmyplHNlMDw==" />
+    </item>
     <item>
       <title>NetBird KS 0.0.1-rc.2</title>
       <pubDate>Mon, 07 Dec 2026 20:31:03 +0000</pubDate>
@@ -25,6 +34,6 @@
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: rjWyEsMNc5jzZcJNlOb/AV/hytBtkJQmslAVwrnZYNxSLr3b32L2MSPDud9M45t4gypfQ+hIqh8c1I6HVjnMCA==
-length: 1797
+edSignature: mySjxfKk09Oi7wGvyTnPPMPEWx8OMn9ihyaNtj8oTuVc0iQod3UtetdZajQHVK2AWE+eEN6eHrCZYd28iwegCQ==
+length: 2524
 -->

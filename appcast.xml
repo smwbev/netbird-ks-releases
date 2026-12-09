@@ -8,6 +8,14 @@
     <language>en</language>
     <sparkle:bundleIdentifier>com.gbxteam.netbirdks</sparkle:bundleIdentifier>
     <item>
+      <title>NetBird KS 0.1.0-alpha.1.1</title>
+      <pubDate>Wed, 09 Dec 2026 09:46:25 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-alpha.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/smwbev/netbird-ks-releases/releases/download/v0.1.0-alpha.1.1/NetBird-KS-0.1.0-alpha.1.1.pkg" length="14282761" type="application/octet-stream" sparkle:installationType="package" sparkle:edSignature="r7V8FzpUa6ctU49Z38c33ysuOv95AiT8jo3G1/v7IUbvSz73CSa/6eaKCc32hFhDuITLd7Cs1Dw4W013rTc2CQ==" />
+    </item>
+    <item>
       <title>NetBird KS 0.1.0-alpha.1</title>
       <pubDate>Wed, 09 Dec 2026 07:27:52 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
@@ -34,6 +42,6 @@
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: mySjxfKk09Oi7wGvyTnPPMPEWx8OMn9ihyaNtj8oTuVc0iQod3UtetdZajQHVK2AWE+eEN6eHrCZYd28iwegCQ==
-length: 2524
+edSignature: O5D6iVTWFopB1y46nvHFfUnAwDv24DC+k/+iXLXSIV3ePoRmBqFaRhnjEn+eIfWShJjGJ8pZRkQrVFTWN/U4AQ==
+length: 3180
 -->
